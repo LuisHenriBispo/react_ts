@@ -1,0 +1,36 @@
+/* Tarefa.css */
+
+.tarefa-container {
+  max-width: 400px;
+  margin: 60px auto;
+  padding: 30px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.tarefa-container h1 {
+ 
+  margin-bottom: 16px;
+}
+
+.tarefa-container h3 {
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 24px;
+  min-height: 24px;
+}
+
+.tarefa-container button {
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #1976d2;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.tarefa-container button:hover {
+  background-color: #155a9c;
+}
