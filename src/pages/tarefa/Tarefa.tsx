@@ -7,7 +7,7 @@ function Tarefa() {
 
     useEffect(() => {
       if(completed){
-        setTarefa('Parabens, vc fez a sua tarefa.')
+        setTarefa('Parabens, sua entrega foi feita com sucesso!')
       }else{
         setTarefa(' ')
       }
@@ -16,7 +16,8 @@ function Tarefa() {
 
   return (
     <div className="tarefa-container"> 
-      <h1>Componente Tarefa</h1>
+      <h1>Finalizando Tarefa</h1>
+      <h3>Voce deseja concluir esta tarefa?</h3>
       <h3>{tarefa}</h3>
       <button onClick={() => setCompleted(!completed)}>{completed ? "Desfazer" : "Concluir tarefa"}</button>
     </div>
